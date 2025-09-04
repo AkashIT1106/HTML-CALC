@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 10px;
+            border: 12px solid black;
+            padding: 10px;
+            padding-top: 100;
+            background-image: url('data:image/jpeg;base64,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');
+            height: 400px;
+            background-color: #e3e9eb;
+            border: 5px solid #221717;
+        }
+        button:hover {
+    background-color: #aa8da8;
+    cursor: pointer;
+}
+        body{
+             margin: 0;
+             height: 100vh; 
+             display: flex;
+            justify-content: center; 
+              align-items: center; 
+              background: url('https://c8.alamy.com/comp/2A18WC9/a-cute-calculator-illustration-vector-for-background-in-blue-and-pink-color-2A18WC9.jpg') no-repeat center center / cover;}
+        .grid-item {
+            background-color: #7b7b7c;
+            padding: 20px;
+            width: 200px;
+            border: 3px solid black;
+            text-align: center;
+        }
+        button{
+            background-color: #dde2e6;
+            display: inline-flex;
+            width: 90%;
+            height: 100%;   
+            text-align: center ;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+        .k{
+            background-color: rgb(137, 227, 234);
+            text-emphasis-color: white;
+        }
+.calculator-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #333;
+  font-family: 'Segoe UI', sans-serif;
+}
+.lo{
+    background-color: rgb(233, 6, 6);
+}
+.po{
+    background-color: rgb(185, 120, 120);
+}
+.ko{
+    background-color: rgb(129, 125, 125);
+}
+
+    </style>
+</head>
+<body>
+   
+
+    <div class="grid-container" ><br>
+        
+        <input type="text" class="grid-item" style=" text-align: left ; font-size: 26px; color: #221717" placeholder="NIL"><br>
+        <div class="grid-item">
+            <table border="0" align="center" width="200px" height="200px">
+            <tr>
+                <th><button class="lo">%</button></th>
+                <td align="center"><button class="lo">CE</button></td>
+                <td align="center"><button class="lo">C</button></td>
+                <td align="center"><button class="lo">AC</button></td>
+            </tr>
+            <tr>
+                <td align="center"><button class="ko"><sup>1</sup>/<sub>x</sub></button></td>
+                <td align="center"><button class="ko">x<sup>2</sup></button></td>
+                <td align="center"><button class="ko">√x</button></td>
+                <td align="center"><button class="po">/</button></td>
+            </tr>
+            <tr>
+                <td align="center"><button text-align="center">1</button></td>
+                <td align="center"><button text-align="center">2</button></td>
+                <td align="center"><button>3</button></td>
+                <td align="center"><button class="po">*</button></td>
+               
+            </tr>
+            <tr>
+                <td align="center"><button>4</button></td>
+                <td align="center"><button> 5</button></td>
+                <td align="center"><button>6</button></td>
+                <td align="center"><button class="po">-</button></td>
+            </tr>  
+            <tr><td align="center"><button>7</button></td>
+                <td align="center"><button>8</button></td>
+                <td align="center"><button>9</button></td>
+                <td align="center"><button class="po">+</button></td>
+            </tr>  
+            <tr>
+                <td align="center"><button class="po"><sup>+</sup>/<sub>-</sub></button></td>
+                <td align="center"><button>0</button></td>
+                <td align="center"><button class="po">.</button></td>
+                <td align="center"><button class="k">=</button></td>
+            </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
